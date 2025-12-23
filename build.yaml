@@ -19,6 +19,8 @@
 #
 ---
 include:
-  - keyboard: corne
-    board: seeeduino_xiao_ble
-
+  - board: seeeduino_xiao_ble
+    shield: corne_left
+  
+  - board: seeeduino_xiao_ble
+    shield: corne_right
